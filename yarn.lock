@@ -8846,10 +8846,10 @@ possible-typed-array-names@^1.0.0:
   resolved "https://registry.yarnpkg.com/possible-typed-array-names/-/possible-typed-array-names-1.0.0.tgz#89bb63c6fada2c3e90adc4a647beeeb39cc7bf8f"
   integrity sha512-d7Uw+eZoloe0EHDIYoe+bQ5WXnGMOpmiZFTuMWCwpjzzkL2nTjcKiAk4hh8TjnGye2TwWOk3UXucZ+3rbmBa8Q==
 
-postcode-validator@^3.10.33:
-  version "3.10.33"
-  resolved "https://registry.yarnpkg.com/postcode-validator/-/postcode-validator-3.10.33.tgz#1ceead024ace9ebfef083b72fe184d994c13a0de"
-  integrity sha512-VvtRVBUnuQ0f374rFqmGiJ4mLScRlgz8MaQK624IFGQMq0buCWtebvsRQJ5Rtx8ldaoNs0jA9amwkp0/6RPRvw==
+postcode-validator@^3.10.35:
+  version "3.10.35"
+  resolved "https://registry.yarnpkg.com/postcode-validator/-/postcode-validator-3.10.35.tgz#7c387126ae849df31dd25ab396326104acce03ad"
+  integrity sha512-BNzZ3vq6N1pnghyYGe15A3shyt5T9Jm/1ZWdKA8JLaIP3r9Ot3kgefl8cQG1Rz+bF0CDn6OoMD45ncfjO9JOxA==
 
 postcss-attribute-case-insensitive@^5.0.0:
   version "5.0.0"
